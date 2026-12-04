@@ -1,11 +1,11 @@
-# PokemonStart v0.78.0
+# PokemonStart v0.79.0
 
-配布ファイルは PokemonStart_v0.78.0.pks です。
+配布ファイルは PokemonStart_v0.79.0.pks です。
 
 ## おしらせ
 
 - 更新の前に、セーブデータのバックアップをとってください
-- 0.67.x〜0.77.0 のセーブは、そのまま続けて遊べます（変換はいりません）。0.78.0 で保存したセーブは、それより前の版（0.77.0 をふくむ）では開けません（つづきから が出ません）。古い版で「はじめから」を選んでレポートを書くと、0.78.0 のセーブは消えます。0.66.x 以前のセーブは、付属の「セーブデータいこうツール」で変換してから遊んでください
+- 0.67.x〜0.78.0 のセーブは、そのまま続けて遊べます（変換はいりません）。0.79.0 で保存したセーブは、それより前の版（0.78.0 をふくむ）では開けません（つづきから が出ません）。古い版で「はじめから」を選んでレポートを書くと、0.79.0 のセーブは消えます。0.66.x 以前のセーブは、付属の「セーブデータいこうツール」で変換してから遊んでください
 
 ## 遊ぶための mGBA
 
@@ -28,6 +28,10 @@ ROM が 128MB なので、新しい mGBA（rom128 の版）でしか遊べませ
 ## 道具の個数
 
 道具の所持数の上限は9999個です。
+
+## バッグの わざマシンケース・きのみぶくろ
+
+あたらしい バッグの画面では、わざマシンケースと きのみぶくろを SELECT に とうろくすると、フィールドから ちょくせつ ひらけます。
 
 # クレジット
 
@@ -56,9 +60,17 @@ ROM が 128MB なので、新しい mGBA（rom128 の版）でしか遊べませ
 - 技の演出の差し替え素材: そらはれ 氏
 - 128MB の ROM に対応させた mGBA: mGBA（Jeffrey Pfau ほか）／ mGBA celio edition（Exormeter）。変更したソース: https://github.com/pm-start/mGBA_celio_edition/tree/rom128
 - Moémon の絵: Moemon Project（https://discord.gg/Ds7bjJMumn）とその作者のみなさん。作者の一覧は .pks の中の「Moemonクレジット.txt」「Moemonクレジット（絵ごと）.txt」
+- Moémon のメガラティアス・メガラティオスの色違い: Kaixer 氏（色のみ差し替え）
 - ジョウトのショップの建物の絵: MART E1（Alistair〈TheDreadHeroAlistair／TheWildDeadHero〉ほか素材集の FRLG Style の作者・Team Aqua's Asset Repo）
 - ギンガ団の歩き姿: Galaxeeh（Team Aqua's Asset Repo・元絵 aveontrainer・PurpleZaffre）
 - ジョウトのジムリーダーなどの戦闘の絵: Black Fragrant（Pokémon FireGold・Team Aqua's Asset Repo）
+- シンオウのトレーナーの戦闘の絵: spilledpizza 氏（素材集の README のクレジット: TheWiggliestJiggliest 氏・RichardPT 氏・robloxmaster376 氏・The Spriters Resource・The Radiant Quartz / Prismatic Platinum team。四天王リョウ・オーバは Rubire4 氏。Team Aqua's Asset Repo）
+- ジョウトのジムの中の間取りと絵: Project Palladium のチーム全体（Team Aqua's Asset Repo）
+- ジョウトのチャンピオンロードの曲: ポケットモンスター ハートゴールド・ソウルシルバーの曲をアレンジ
+- 想像ポケモン カゲミィ・ワルニャゴ・オヤブニャゴ、初代御三家の新メガシンカ 7 形態: MAKIO419 氏
+- 想像ポケモン シャリタツ イタチョーのすがた: 白縫ブラン 氏
+- 新しいバッグの画面の配置と見た目: Shiny-Miner/CFRU-expansion（https://github.com/Shiny-Miner/CFRU-expansion）
+- 女の子の字: ポケットモンスター エメラルド（pokeemerald）の字
 - ずかんの説明文: PokéAPI（pokeapi/pokeapi）
 - pokeemerald-expansion（rh-hideout）ほか。詳しくは各プロジェクトのクレジットを参照
 - 営利目的での利用はできません（CFRU の条件）
